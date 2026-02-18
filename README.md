@@ -1,16 +1,18 @@
-## Hi there 👋
+Hi 👋 I'm Catherine Wambua
 
-<!--
-**catelenaw-data/catelenaw-data** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Data Analyst based in Kenya  
+📊 Skilled in Python, Excel, Data Visualization, Business Analytics  
+🌍 Open to Remote Opportunities  
 
-Here are some ideas to get you started:
+🔧 Skills
+- Python (Pandas, NumPy, Matplotlib, Seaborn)
+- Excel & Google Sheets
+- Data Cleaning & Transformation
+- Dash & Streamlit
+- JavaScript & Node.js (Project-based)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📈 Interests
+- Fintech Analytics
+- Logistics & Supply Chain Data
+- Marketplace & Operations Analytics
+- Business Intelligence & Reporting
